@@ -362,6 +362,18 @@ body {
   }
 }
 
+/* Photos further down a research page: as wide as the illustration, in the 5:4 frame used on the home page.
+   Set object-position inline to match the home page crop. */
+#main .archive .research-hero--aside.research-hero--photo {
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+
+/* Images with a white background get a faint edge, so they stand out from the white panel */
+#main .archive .research-hero--aside.research-hero--edged {
+  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+}
+
 /* Featured publications */
 #main .archive .featured-pubs {
   margin: 0 0 36px;

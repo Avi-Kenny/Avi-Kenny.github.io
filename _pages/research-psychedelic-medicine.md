@@ -17,6 +17,8 @@ Despite these promising results and a demonstrated need for low-cost and effecti
 
 ## Objectives
 
+<img class="research-hero research-hero--aside research-hero--photo" style="object-position: center 85%" src="{{ site.baseurl }}/images/home/section-mycelium.jpg" alt="A gloved hand holds a culture dish of white fungal mycelium in a laboratory" loading="lazy">
+
 We are currently working to develop and pilot test a scalable and cost-effective PAT delivery model for the treatment of MDD in Jamaica as a representative LMIC setting. Our delivery approach is designed to be low-cost, efficient, culturally grounded, and adapted to the Jamaican context. This model will include protocols for recruitment, screening, participant preparation, dosing session conduct, and integration therapy. Through a pilot single-arm clinical trial, we seek to determine the feasibility, safety, acceptability, and preliminary efficacy of PAT using fungal biomass. This will involve the enrollment of roughly 20 participants diagnosed with MDD in Jamaica to assess pre/post changes in key depression measures, as well as other measures related to adverse events, feasibility, and acceptability.
 
 ## Approach and Partnerships

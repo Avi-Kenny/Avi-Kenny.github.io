@@ -26,38 +26,50 @@ features:
     eyebrow: "Research area"
     title: "Psychedelic medicine in global health"
     text: "Through a partnership with the University of the West Indies in Mona, Jamaica, we seek to develop a scalable and cost-effective model for the delivery of psilocybin-assisted therapy to treat depression and other mental health conditions in low- and middle-income countries."
-    image: /images/home/section-connections.svg
-    alt: "Pastel neurons reaching toward each other"
+    image: /images/home/section-mycelium.jpg
+    # The photo is portrait, so most of it is cropped away; this keeps the dish in view
+    image_position: "center 85%"
+    alt: "A gloved hand holds a culture dish of white fungal mycelium in a laboratory"
   - id: clinical-trial-methodology
     eyebrow: "Research area"
     title: "Clinical trial methodology"
     text: "We study trial designs used extensively in global health settings, such as cluster randomized trials and stepped wedge designs, as well as quasi-experimental methods such as interrupted time series designs and generalized difference-in-differences analyses."
-    image: /images/home/section-wedge.svg
-    alt: "A stepped wedge design: clusters cross over to the intervention one step at a time"
+    # Same crop as the research page, with white space at the left where the text panel overlaps it
+    image: /images/home/section-derivation-home.png
+    alt: "Excerpt of a mathematical derivation involving matrix products and sums"
   - id: evaluation-implementation
     eyebrow: "Research area"
     title: "Global Health evaluation and implementation science"
     text: "In partnership with the Research Design and Analysis Core (RDAC) at the Duke Global Health Institute (DGHI), we apply modern quantitative research methods and statistical tools to a wide variety of global health studies. Examples of impact evaluations include community health workers in Liberia, mass distribution of azithromycin in Northern Nigeria, and antimicrobial overprescription in Sri Lanka."
-    image: /images/home/section-map.svg
-    alt: "A map of Africa and South Asia with Liberia, Nigeria, Kenya, Tanzania, South Africa and Sri Lanka highlighted"
+    image: /images/home/section-log-bridge.jpg
+    # Which part of the photo to keep when it is cropped to fit: "right" keeps the motorbike clear of the text panel
+    image_position: "right"
+    alt: "Two men guide a red motorbike across a bridge of logs over a stream on a forest dirt road"
 partners_title: "Affiliations and partners"
 # logo: file in images/partners/. The name is not shown, but screen readers announce it.
 partners:
   - name: "The Duke Global Health Institute"
     url: "https://globalhealth.duke.edu/"
     logo: dghi.svg
-  - name: "The Research Design and Analysis Core (RDAC)"
-    url: "https://sites.globalhealth.duke.edu/rdac/"
-    logo: rdac.png
-  - name: "The University of the West Indies"
-    url: "https://www.uwi.edu/"
-    logo: uwi.png
-  - name: "The Center for Global Mental Health"
-    url: "https://sites.globalhealth.duke.edu/cgmh/"
-    logo: cgmh.png
+  - name: "The Multidisciplinary Association for Psychedelic Studies (MAPS)"
+    url: "https://maps.org/"
+    logo: maps.png
   - name: "The Duke Department of Biostatistics & Bioinformatics"
     url: "https://biostat.duke.edu/"
     logo: biostat.svg
+  # The CPPH site only has a logo for dark backgrounds; this copy has its lettering recolored dark
+  - name: "The Center for Psychedelic Public Health (CPPH)"
+    url: "https://www.psychedelicpublichealth.org/"
+    logo: cpph.svg
+  - name: "The Center for Global Mental Health"
+    url: "https://sites.globalhealth.duke.edu/cgmh/"
+    logo: cgmh.png
+  - name: "The University of the West Indies"
+    url: "https://www.uwi.edu/"
+    logo: uwi.png
+  - name: "The Research Design and Analysis Core (RDAC)"
+    url: "https://sites.globalhealth.duke.edu/rdac/"
+    logo: rdac.png
   - name: "Climate Change and Global Health Initiative"
     url: "https://climate.globalhealth.duke.edu/"
     logo: cghi.png

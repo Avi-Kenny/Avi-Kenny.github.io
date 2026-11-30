@@ -13,6 +13,7 @@ layout: compress
     <script>document.documentElement.classList.add('has-reveal');</script>
     <link rel="stylesheet" href="{{ base_path }}/assets/css/theme.css">
     <link rel="stylesheet" href="{{ base_path }}/assets/css/home.css">
+    <link rel="stylesheet" href="{{ base_path }}/assets/css/icons.css">
     {% include head/custom.html %}
   </head>
 
@@ -43,7 +44,7 @@ layout: compress
       <section class="features">
         {% for feature in page.features %}
           <article class="feature" id="{{ feature.id }}">
-            <img class="feature__image reveal" src="{{ base_path }}{{ feature.image }}" alt="{{ feature.alt }}" width="1200" height="1200" loading="lazy">
+            <img class="feature__image{% if feature.image_fit == 'contain' %} feature__image--contain{% endif %} reveal" src="{{ base_path }}{{ feature.image }}" alt="{{ feature.alt }}" width="1200" height="1200" loading="lazy"{% if feature.image_position %} style="object-position: {{ feature.image_position }}"{% endif %}>
             <div class="feature__panel glass reveal">
               <p class="eyebrow">{{ feature.eyebrow }}</p>
               <h2>{{ feature.title }}</h2>
@@ -52,6 +53,11 @@ layout: compress
             </div>
           </article>
         {% endfor %}
+      </section>
+
+      {% assign about_page = site.pages | where: "url", "/about/" | first %}
+      <section class="home-pi reveal" aria-label="Principal investigator">
+        {% include pi-card.html bio=about_page.bio %}
       </section>
 
       <section class="partners reveal" aria-labelledby="partners-heading">
