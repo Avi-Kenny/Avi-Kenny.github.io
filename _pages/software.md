@@ -7,7 +7,7 @@ author_profile: false
 
 <!-- https://gh-card.dev/ -->
 
-<img src="http://ghchart.rshah.org/Avi-Kenny" alt="Avi Kenny's Github chart" />
+<img src="https://ghchart.rshah.org/Avi-Kenny" alt="Avi Kenny's Github chart" />
 
 <hr style="height:1px;border:none;color:#333;background-color:#666;" />
 

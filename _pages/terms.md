@@ -1,37 +1,33 @@
 ---
 permalink: /terms/
-title: "Terms and Privacy Policy"
-modified: 2016-06-06
+title: "Privacy Policy"
+modified: 2026-12-31
+author_profile: false
 ---
 
-{% include base_path %}
-{% include toc %}
+This site does not use analytics, advertising, or comments, and it does not set cookies of its own. It does rely on a few outside services, described below.
 
-## Privacy Policy
+## Contact form
 
-This Privacy Policy outlines the types of personal information that is received and collected and how it is used.
+Messages sent through the [contact form](/contact/) are handled by Web3Forms, which stores them and forwards them to us by email. Web3Forms receives the name, email address, and message you enter, and may also record technical details such as your IP address, browser, and the time you sent the message. See the [Web3Forms privacy policy](https://web3forms.com/privacy).
 
-### Log Files
+We use this information only to read and reply to your message. If you would rather not use the form, you can email us directly.
 
-Like many other websites, this site uses log files to help learn about when, from where, and how often traffic flows to this site. The information in these log files include:
+## Hosting
 
-* Internet Protocol addresses (IP)
-* Types of browser
-* Internet Service Provider (ISP)
-* Date and time stamp
-* Referring and exit pages
-* Number of clicks
+The site is hosted on GitHub Pages. GitHub may record visitors' IP addresses for security purposes. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-All of this information is not linked to anything that is personally identifiable.
+## Content loaded from other sites
 
-### Cookies and Web Beacons
+- Every page loads a font from [Google Fonts](https://developers.google.com/fonts/faq/privacy).
+- The [software](/software/) page loads status badges and a chart from shields.io, r-pkg.org, codecov.io, GitHub, and rshah.org.
 
-When you visit this site "convenience" cookies are stored on your computer when you submit a comment to help you log in faster to [Disqus](http://disqus.com) the next time you leave a comment.
+Your browser contacts these services directly, so they receive your IP address and basic browser details.
 
-Third-party advertisers may also place and read cookies on your browser and/or use web beacons to collect information. This site has no access or control over these cookies. You should review the respective privacy policies on any and all third-party ad servers for more information regarding their practices and how to opt-out.
+## Browser storage
 
-If you wish to disable cookies, you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers' websites.
+The site saves your scroll position in your browser so that the Back button returns you to the same place. This stays on your device and is cleared when you close the tab.
 
-#### Google Analytics
+## Questions
 
-Google Analytics is a web analytics tool. It reports website trends using cookies and web beacons without identifying individual visitors. You can read [Google Analytics Privacy Policy](http://www.google.com/analytics/learn/privacy.html).
+To ask about this policy, or to have a message you sent us deleted, email [{{ site.author.email }}](mailto:{{ site.author.email }}).
