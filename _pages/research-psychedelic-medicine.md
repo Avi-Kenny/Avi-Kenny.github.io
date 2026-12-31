@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Psychedelic medicine in global health"
+description: "Scalable, low-cost psilocybin-assisted therapy for the treatment of depression in low- and middle-income countries (Avi Kenny, PhD)."
 permalink: /research/psychedelic-medicine/
 author_profile: false
 ---

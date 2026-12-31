@@ -1,6 +1,8 @@
 ---
 layout: home
 permalink: /
+seo_title: "The Kenny Lab at Duke University (Avi Kenny, PhD)"
+description: "The Kenny Lab, led by Avi Kenny, PhD (Assistant Professor of Biostatistics & Bioinformatics and Global Health at Duke University) studies psychedelic medicine in global health, develops clinical trial methodology, and conducts global health evaluation and implementation science worldwide."
 hero:
   title: "Developing methodology and interventions to"
   title_emphasis: "improve global health"

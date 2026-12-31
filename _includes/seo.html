@@ -6,7 +6,10 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
+{% comment %} A page can set seo_title to choose its full title in search results and browser tabs. {% endcomment %}
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+{% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 
@@ -41,15 +44,16 @@
 
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<meta property="og:title" content="{{ seo_title | default: site.title }}">
+{% if seo_description %}
+  <meta name="description" content="{{ seo_description | strip }}">
+  <meta property="og:description" content="{{ seo_description | strip }}">
+{% endif %}
+{% assign seo_image = site.author.avatar | prepend: "/images/" | prepend: base_path | replace: " ", "%20" %}
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-{% endif %}
-
-{% if page.excerpt %}
-  <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
 {% if site.twitter.username %}
@@ -89,6 +93,13 @@
   <meta property="og:image" content="{% if page.header.overlay_image contains "://" %}{{ page.header.overlay_image }}{% else %}{{ page.header.overlay_image | prepend: "/images/" | prepend: base_path }}{% endif %}">
 {% endif %}
 
+{% unless page.header.image or page.header.overlay_image %}
+  <meta property="og:image" content="{{ seo_image }}">
+{% endunless %}
+
+{% unless page.date %}<meta property="og:type" content="website">{% endunless %}
+{% unless site.twitter.username %}<meta name="twitter:card" content="summary">{% endunless %}
+
 {% if page.date %}
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
@@ -112,17 +123,51 @@
   </script>
 {% endif %}
 
-{% if site.social %}
-  <script type="application/ld+json">
-    {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
-    }
-  </script>
-{% endif %}
+{% comment %} Tells search engines who the site is about. Profile links are set under "social" in _config.yml. {% endcomment %}
+{% assign seo_home = seo_url | append: "/" %}
+{% assign seo_about = site.pages | where: "url", "/about/" | first %}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": {{ seo_home | append: "#avi-kenny" | jsonify }},
+        "name": {{ site.author.name | jsonify }},
+        "honorificSuffix": "PhD",
+        "jobTitle": "Assistant Professor",
+        "description": {{ seo_about.bio | jsonify }},
+        "url": {{ seo_home | jsonify }},
+        "image": {{ seo_image | jsonify }},
+        "worksFor": { "@type": "CollegeOrUniversity", "name": "Duke University", "url": "https://duke.edu/" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Washington", "url": "https://www.washington.edu/" },
+        "knowsAbout": {{ seo_about.interests | jsonify }},
+        "sameAs": {{ site.social.links | jsonify }}
+      },
+      {
+        "@type": "ResearchOrganization",
+        "@id": {{ seo_home | append: "#lab" | jsonify }},
+        "name": {{ site.title | jsonify }},
+        "url": {{ seo_home | jsonify }},
+        "founder": { "@id": {{ seo_home | append: "#avi-kenny" | jsonify }} },
+        "parentOrganization": { "@type": "CollegeOrUniversity", "name": "Duke University", "url": "https://duke.edu/" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": {{ seo_home | append: "#website" | jsonify }},
+        "name": {{ site.title | jsonify }},
+        "alternateName": {{ site.author.name | jsonify }},
+        "url": {{ seo_home | jsonify }},
+        "publisher": { "@id": {{ seo_home | append: "#lab" | jsonify }} }
+      }{% if page.url == "/about/" %},
+      {
+        "@type": "ProfilePage",
+        "url": {{ seo_home | append: "about/" | jsonify }},
+        "mainEntity": { "@id": {{ seo_home | append: "#avi-kenny" | jsonify }} }
+      }{% endif %}
+    ]
+  }
+</script>
 
 {% if site.google_site_verification %}
   <meta name="google-site-verification" content="{{ site.google_site_verification }}" />

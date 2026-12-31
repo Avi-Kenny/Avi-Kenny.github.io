@@ -1,6 +1,8 @@
 ---
 layout: archive
 title: "Publications"
+seo_title: "Publications (Avi Kenny, PhD; The Kenny Lab)"
+description: "Peer-reviewed publications by Avi Kenny and the Kenny Lab group members at Duke University."
 permalink: /publications/
 author_profile: false
 # Shown as cards at the top of the page, in this order.

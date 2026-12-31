@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Clinical trial methodology"
+description: "Statistical methods for clinical trials, including cluster randomized trials (CRTs), stepped wedge CRTs, and individually-randomized designs (Avi Kenny, PhD)."
 permalink: /research/clinical-trial-methodology/
 author_profile: false
 ---

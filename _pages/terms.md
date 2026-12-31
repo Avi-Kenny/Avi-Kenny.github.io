@@ -1,6 +1,7 @@
 ---
 permalink: /terms/
 title: "Privacy Policy"
+description: "How the Kenny Lab website handles visitor information."
 modified: 2026-12-31
 author_profile: false
 ---

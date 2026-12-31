@@ -10,8 +10,8 @@ locale                   : "en-US"
 title                    : "The Kenny Lab"
 title_separator          : "-"
 name                     : &name "Avi Kenny"
-description              : &description "Duke University"
-url                      : https://TheKennyLab.com # no trailing slash: links add their own
+description              : &description "The Kenny Lab, led by Avi Kenny at Duke University, develops statistical methods for clinical trials and program evaluations to improve global health."
+url                      : https://thekennylab.com # no trailing slash: links add their own
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Avi-Kenny/Avi-Kenny.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -65,10 +65,15 @@ facebook:
 og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
+# These pages are all about Avi Kenny. Search engines use them to connect the site with the person.
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  links:
+    - https://scholars.duke.edu/person/avi.kenny
+    - https://biostat.duke.edu/profile/avi-kenny
+    - https://globalhealth.duke.edu/people/kenny-avi
+    - https://scholar.google.com/citations?user=RJOes1QAAAAJ
+    - https://orcid.org/0000-0002-9465-7307
+    - https://github.com/Avi-Kenny
 
 
 # Site Author

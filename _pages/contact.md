@@ -1,6 +1,8 @@
 ---
 permalink: /contact/
 title: "Contact"
+seo_title: "Contact Info (Avi Kenny, PhD; The Kenny Lab)"
+description: "Get in touch with Avi Kenny and the Kenny Lab at Duke University."
 excerpt: "Contact the Kenny Lab"
 author_profile: false
 # Web3Forms access key (https://web3forms.com). It is safe to publish, and messages go to the

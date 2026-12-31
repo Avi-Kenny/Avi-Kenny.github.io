@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Global health evaluation and implementation science"
+description: "Global health evaluation and implementation science studies in low- and middle-income countries (Avi Kenny, PhD)."
 permalink: /research/evaluation-implementation/
 author_profile: false
 ---

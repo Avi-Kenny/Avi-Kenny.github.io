@@ -1,6 +1,8 @@
 ---
 layout: archive
 title: "Software"
+seo_title: "R Packages and Software (Avi Kenny, PhD; The Kenny Lab)"
+description: "Open-source R packages: SimEngine for statistical simulations, steppedwedge for stepped wedge trials, and vaccine for immune correlates analysis (maintained by Avi Kenny)."
 permalink: /software/
 author_profile: false
 ---
